@@ -2,11 +2,7 @@
 🩺 AI Healthcare Chatbot
 An Interactive Healthcare Information & Symptom Assistance Prototype
 Making basic health information easier to explore through a simple conversational interface.
-<br/>
-![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Project](https://img.shields.io/badge/Project-Academic-0F766E?style=for-the-badge)
-</div>
+          
 ---
 ✨ Project at a glance
 AI Healthcare Chatbot is a Python-based web application built with Streamlit. It provides a conversational way to explore general information about a limited set of common symptoms.
